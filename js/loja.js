@@ -67,7 +67,7 @@
     rodape.hidden = false;
     lista.innerHTML = itens.map((i, n) => `
       <div class="item-carrinho">
-        <a href="${i.url}"><img src="/outdated/img/produtos/${i.foto}-240.webp" alt=""></a>
+        <a href="${i.url}"><img src="/img/produtos/${i.foto}-240.webp" alt=""></a>
         <div>
           <div class="item-carrinho-nome">${i.nome}</div>
           ${i.variacao ? `<div>${i.variacao}</div>` : ''}
